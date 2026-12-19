@@ -1,5 +1,28 @@
-# Datagovernanceanalysis-
+<div align="center">
 
-This study case show an exploratory data analysis on educational program feedback using the Pandas, Seaborn, and Matplotlib libraries. It first loads an offline program dataset named Data_Offline.csv, which contains participant ratings on various instructional aspects such as tutor expertise, communication clarity, and overall material comprehension. The code calculates the average scores across three main pillars—tutor quality, material comprehension, and operational quality—and visualizes these performance metrics using a Seaborn bar chart.  
+# 📊 Data Governance Analysis — Rakamin Academy
 
-then, analyzing an online program dataset named Data_Online.csv, which tracks mentor performance across specific indicators like punctuality, interactivity, and responsiveness outside of live sessions. These indicators are aggregated into average scores and displayed in a secondary horizontal bar chart to evaluate online mentor effectiveness. Finally, the notebook attempts to load a third dataset for webinar performance (Data_Webinar.csv), but the execution fails due to a syntax error where pd.read.csv is used instead of the correct pd.read_csv Pandas function
+*Evaluating educational program feedback using DAMA-DMBOK & MERL frameworks.*
+
+![Status](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)
+![Framework](https://img.shields.io/badge/framework-DAMA--DMBOK%20%7C%20MERL-6C63FF?style=flat-square)
+![Interactive](https://img.shields.io/badge/demo-live%20dashboard-ff9bb5?style=flat-square)
+
+</div>
+
+## ✨ Overview
+This repository documents a data governance and program evaluation analysis conducted for **Rakamin Academy**, structured around:
+- **DAMA-DMBOK** principles (data quality, metadata, stewardship, and governance controls)
+- **MERL** (Monitoring, Evaluation, Research, and Learning) to translate participant feedback into actionable program improvements
+
+## 🗂️ Repository Structure
+```text
+.
+├── README.md
+└── datarakaminanalysis.<ext>   # Main analysis / dataset (rename to actual extension)
+
+flowchart LR
+    A[Program Feedback Data] --> B[Data Quality & Validation]
+    B --> C[DAMA-DMBOK Assessment]
+    C --> D[MERL Evaluation & Metrics]
+    D --> E[Interactive Dashboard & Insights]
