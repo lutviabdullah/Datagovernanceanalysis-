@@ -19,8 +19,8 @@
 <!-- Quick Jump Pill Links -->
 [✨ Overview](#-overview) •
 [🗺️ Pipeline](#️-governance-flow) •
+[🔍 Frameworks](#-explore-the-frameworks) •
 [🧸 Interactive Checklist](#-interactive-checklist) •
-[🔍 Framework Deep-Dive](#-explore-the-frameworks) •
 [🚀 Run It](#-quick-start)
 
 </div>
@@ -40,6 +40,7 @@ This repository documents a **Data Governance & Program Feedback Analysis** proj
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f3e8ff', 'primaryBorderColor': '#c4b5fd', 'primaryTextColor': '#4c3b6b', 'lineColor': '#f4a8c7', 'secondaryColor': '#dcfce7', 'tertiaryColor': '#fef3c7'}}}%%
 flowchart LR
-    A["📥 Program Feedback"] --> B["🫧 Data Quality Check"]
-    B --> C["🛡️ DAMA-DMBOK Audit"]
-    C --> D["📏
+    A["Program Feedback"] --> B["Data Quality Check"]
+    B --> C["DAMA-DMBOK Audit"]
+    C --> D["MERL Evaluation"]
+    D --> E["Actionable Insights"]
