@@ -18,4 +18,40 @@
 
 <br/><br/>
 
-<!-- Quick Jump
+<!-- Quick Jump Pill Links -->
+[✨ Overview](#-overview) •
+[🗺️ Flow](#️-governance-flow) •
+[🔍 Explore](#-interactive-framework-explorer) •
+[🧸 Checklist](#-project-checklist) •
+[🚀 Run It](#-quick-start) •
+[💌 Say Hi](#-connect)
+
+</div>
+
+---
+
+## ✨ Overview
+
+> *"Good data is like a tidy room — everything has a label, a home, and an owner."* 🧺🌸
+
+Welcome to my **Data Governance & Program Feedback Analysis** repo for **Rakamin Academy**!  
+This project pairs **DAMA-DMBOK** governance standards with the **MERL** evaluation lens to make educational feedback **cleaner, more trustworthy, and genuinely actionable**.
+
+| At a Glance | Details |
+| :--- | :--- |
+| 🏫 **Case Context** | Rakamin Academy — educational program feedback |
+| 🛡️ **Governance Lens** | DAMA-DMBOK (quality, metadata, stewardship) |
+| 📏 **Evaluation Lens** | MERL (Monitoring, Evaluation, Research, Learning) |
+| 📦 **Main File** | `datarakaminanalysis` (~87.6 KB)[cite: 13] |
+
+---
+
+## 🗺️ Governance Flow
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f3e8ff', 'primaryBorderColor': '#c4b5fd', 'primaryTextColor': '#4c3b6b', 'lineColor': '#f4a8c7', 'secondaryColor': '#dcfce7', 'tertiaryColor': '#fef3c7'}}}%%
+flowchart LR
+    A["Program Feedback"] --> B["Data Quality Check"]
+    B --> C["DAMA-DMBOK Audit"]
+    C --> D["MERL Evaluation"]
+    D --> E["Actionable Insights"]
